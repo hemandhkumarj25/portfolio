@@ -3,6 +3,7 @@ import Hero from './components/Hero.jsx';
 import Skills from './components/Skills.jsx';
 import Projects from './components/Projects.jsx';
 import Resume from './components/Resume.jsx';
+import Achievements from './components/Achievements.jsx';
 import Tracker from './tracker/Tracker.jsx';
 import Contact from './components/Contact.jsx';
 import { profile } from './data/profile.js';
@@ -16,6 +17,7 @@ export default function App() {
         <Skills />
         <Projects />
         <Resume />
+        <Achievements />
         <Tracker />
         <Contact />
       </main>

@@ -1,5 +1,21 @@
 import Section from './Section.jsx';
-import { experience, education, profile } from '../data/profile.js';
+import { experience, education, certifications, profile } from '../data/profile.js';
+
+function ListCard({ title, icon, items }) {
+  return (
+    <div className="card md:col-span-2">
+      <h3 className="mb-4 font-semibold">{title}</h3>
+      <ul className="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+        {items.map((t) => (
+          <li key={t} className="flex gap-2.5">
+            <span aria-hidden className="text-brand-600">{icon}</span>
+            {t}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 function Timeline({ items, render }) {
   return (
@@ -50,6 +66,7 @@ export default function Resume() {
             Download full résumé (PDF)
           </a>
         </div>
+        <ListCard title="Certifications" icon="✓" items={certifications} />
       </div>
     </Section>
   );

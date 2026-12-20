@@ -1,40 +1,52 @@
 // ─────────────────────────────────────────────────────────────
 // Edit this file to make the portfolio yours. Everything on the
 // page (except the tracker's problem log) is driven from here.
+// Source: LinkedIn profile export + résumé (Dec 2026).
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: 'Hemandhkumar J',
-  role: 'Full-Stack Developer',
-  status: 'Open to internships & full-time roles',
-  // Big hero headline: the highlighted phrase gets the gradient.
+  name: 'Hemandh Kumar J',
+  role: 'Full Stack Engineer',
+  status: 'Open to full-stack roles',
   headline: { before: 'Building for the web,', highlight: 'one problem', after: 'at a time.' },
-  tagline: 'Full-stack developer working across MERN, Java and SQL. I ship clean, fast interfaces and practise DSA every day. The tracker below is the proof.',
-  location: 'City, Country',
-  email: 'you@example.com',
+  tagline:
+    'Full stack engineer building web apps with JavaScript, Node.js, React and SQL. HCL GUVI certified. ' +
+    'Smart India Hackathon 2019 runner-up. I practise DSA every day, and the tracker below logs it.',
+  location: 'Theni, Tamil Nadu, India',
+  email: 'hemandhkumarj25@icloud.com',
   github: 'hemandhkumarj25', // your GitHub username: powers the GitHub activity panel
-  linkedin: 'https://www.linkedin.com/in/your-handle',
+  linkedin: 'https://www.linkedin.com/in/jhemandhkumar/',
   resumeUrl: 'resume.pdf', // put resume.pdf inside /public
   about:
-    'Computer science student and developer who enjoys turning ideas into products. ' +
-    'I work mostly with React and Node.js, care about clean UI, and practise data structures ' +
-    'and algorithms daily. This site doubles as my progress log.',
+    'Computer Science engineer (B.E., Anna University, 2019), certified in Full Stack AI Development by HCL GUVI. ' +
+    'I build across the stack, from ' +
+    'MongoDB and MySQL schemas to React interfaces, and lately AI features such as retrieval-augmented chatbots. ' +
+    'Interested in web and mobile development, AI and IoT, and cloud and DevOps.',
 };
 
+// Add your handles here; entries left as 'your-handle' are hidden.
 export const codingProfiles = [
   { name: 'LeetCode', url: 'https://leetcode.com/your-handle' },
   { name: 'Codeforces', url: 'https://codeforces.com/profile/your-handle' },
   { name: 'GeeksforGeeks', url: 'https://www.geeksforgeeks.org/user/your-handle' },
-];
+].filter((p) => !p.url.includes('your-handle'));
 
 export const skills = [
-  { group: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'C++', 'Java', 'SQL'] },
-  { group: 'Frontend', items: ['React', 'Tailwind CSS', 'HTML5', 'CSS3', 'Vite'] },
-  { group: 'Backend', items: ['Node.js', 'Express', 'REST APIs', 'MongoDB', 'PostgreSQL'] },
-  { group: 'Tools', items: ['Git', 'GitHub Actions', 'Docker', 'Netlify', 'Linux'] },
+  { group: 'Languages', items: ['JavaScript', 'Java', 'Python', 'C++', 'C', 'PHP', 'SQL'] },
+  { group: 'Frontend', items: ['React', 'HTML5', 'CSS3', 'Bootstrap', 'Tailwind CSS', 'Vite'] },
+  { group: 'Backend & Data', items: ['Node.js', 'Express', 'REST APIs', 'MongoDB', 'MySQL', 'Oracle XE', 'RAG / LLM APIs'] },
+  { group: 'Tools & Platforms', items: ['Git', 'VS Code', 'IntelliJ IDEA', 'PyCharm', 'Android Studio', 'Ubuntu', 'Netlify'] },
 ];
 
 export const projects = [
+  {
+    title: 'AI Document Q&A Chatbot',
+    description:
+      'Retrieval-augmented chatbot: upload documents, ask questions, get answers grounded in them with numbered citations. FAISS or Pinecone vector store, local embeddings.',
+    tags: ['Node.js', 'Express', 'AI', 'JavaScript'],
+    github: '',
+    demo: '',
+  },
   {
     title: 'E-commerce App',
     description: 'Full-stack MERN store with product catalogue, cart and checkout.',
@@ -58,9 +70,24 @@ export const projects = [
   },
   {
     title: 'Student Management System (CLI)',
-    description: 'Command-line Java application for registering and managing student records.',
+    description: 'Console Java application for adding, viewing and managing student records, persisted to CSV.',
     tags: ['Java'],
     github: 'https://github.com/hemandhkumarj25/Student-Management-System-CLI-Based---Project-1',
+    demo: '',
+  },
+  {
+    title: 'Software Robot for Statistical Information',
+    description:
+      'Web application built in 36 hours for the Ministry of Statistics and Programme Implementation at Smart India Hackathon 2019, Guwahati. Placed 1st runner-up.',
+    tags: ['Hackathon', 'Web'],
+    github: '',
+    demo: '',
+  },
+  {
+    title: 'IoT Online Referendum',
+    description: 'Final-year project (2019): IoT-based online referendum using a trusted endorsement system.',
+    tags: ['IoT'],
+    github: '',
     demo: '',
   },
   {
@@ -74,27 +101,52 @@ export const projects = [
 
 export const experience = [
   {
-    role: 'Software Engineering Intern',
-    org: 'Company Name',
-    period: 'May 2026 – Aug 2026',
-    points: [
-      'Built React dashboards used by the internal support team.',
-      'Cut API response times by caching hot queries in Node.js.',
-    ],
+    role: 'Intern, PHP Web Development',
+    org: 'Nandha InfoTech',
+    period: 'May 2018 – Jun 2018 · Coimbatore',
+    points: ['Internship programme in PHP web development at a software development company.'],
   },
   {
-    role: 'Open Source Contributor',
-    org: 'Various projects',
-    period: '2025 – Present',
-    points: ['Fixed bugs and wrote docs for JavaScript tooling projects.'],
+    role: 'PHP Trainee',
+    org: 'iDreams Technologies',
+    period: 'Sep 2017 · Chennai',
+    points: ['Hands-on training in web and mobile app development.'],
   },
 ];
 
 export const education = [
   {
-    degree: 'B.Tech in Computer Science',
-    org: 'University Name',
-    period: '2023 – 2027',
-    detail: 'Coursework: Data Structures, Algorithms, DBMS, Operating Systems, Networks.',
+    degree: 'B.E. in Computer Science and Engineering',
+    org: 'Nadar Saraswathi College of Engineering and Technology (Anna University)',
+    period: '2015 – 2019',
+    detail: 'Graduated with 79%. President of the FIST Association, CSE Department (2018–19); organised the national-level symposium TECHCORE-17.',
   },
+];
+
+export const achievements = [
+  {
+    award: '1st Runner-Up',
+    event: 'Smart India Hackathon 2019',
+    detail: 'National hackathon in Guwahati, Assam, held by the Ministry of HRD and AICTE. Built a software robot for statistical information and compilation for the Ministry of Statistics and Programme Implementation in 36 hours.',
+    year: '2019',
+  },
+  {
+    award: 'First Prize',
+    event: 'DIGI-PRO',
+    detail: 'Paper presentation contest conducted by Nadar Saraswathi College of Engineering and Technology, Theni.',
+    year: '',
+  },
+  {
+    award: 'Second Prize',
+    event: 'INTELLIGENCIA-15',
+    detail: 'District-level quiz competition held by CADD Centre, Theni.',
+    year: '2015',
+  },
+];
+
+export const certifications = [
+  'HCL GUVI: Full Stack Engineer, Full Stack AI Development programme (Jun – Dec 2026)',
+  'Google Udacity Scholar 2018: Front-End Web Developer',
+  'GUVI: Computational Thinking, MongoDB',
+  'SoloLearn: C++, Java, SQL, Python, PHP, JavaScript, HTML',
 ];
