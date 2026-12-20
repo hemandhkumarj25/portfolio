@@ -6,11 +6,11 @@
 
 export const profile = {
   name: 'Hemandh Kumar J',
-  role: 'Full Stack Engineer',
+  role: 'Full Stack Developer',
   status: 'Open to full-stack roles',
   headline: { before: 'Building for the web,', highlight: 'one problem', after: 'at a time.' },
   tagline:
-    'Full stack engineer building web apps with JavaScript, Node.js, React and SQL. HCL GUVI certified. ' +
+    'Full stack developer building web apps with JavaScript, Node.js, React and SQL. Certified Full Stack Engineer (HCL GUVI). ' +
     'Smart India Hackathon 2019 runner-up. I practise DSA every day, and the tracker below logs it.',
   location: 'Theni, Tamil Nadu, India',
   email: 'hemandhkumarj25@icloud.com',
@@ -25,6 +25,13 @@ export const profile = {
 };
 
 // Add your handles here; entries left as 'your-handle' are hidden.
+// Quick facts on the About me card.
+export const highlights = [
+  { value: 'B.E. CSE', label: 'Anna University, 2019' },
+  { value: 'SIH 2019', label: '1st Runner-Up' },
+  { value: 'HCL GUVI', label: 'Full Stack AI certified' },
+];
+
 export const codingProfiles = [
   { name: 'LeetCode', url: 'https://leetcode.com/your-handle' },
   { name: 'Codeforces', url: 'https://codeforces.com/profile/your-handle' },
@@ -145,7 +152,7 @@ export const achievements = [
 ];
 
 export const certifications = [
-  'HCL GUVI: Full Stack Engineer, Full Stack AI Development programme (Jun – Dec 2026)',
+  'HCL GUVI: Certified Full Stack Engineer, Full Stack AI Development programme (Jun – Dec 2026)',
   'Google Udacity Scholar 2018: Front-End Web Developer',
   'GUVI: Computational Thinking, MongoDB',
   'SoloLearn: C++, Java, SQL, Python, PHP, JavaScript, HTML',
